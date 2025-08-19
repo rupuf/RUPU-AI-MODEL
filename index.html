@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Assistant</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wrap">
+  <h2>AI Assistant (Full Backend)</h2>
+
+  <div class="card">
+    <h3>Auth</h3>
+    <input id="username" placeholder="username" />
+    <input id="password" type="password" placeholder="password" />
+    <button id="signup">Sign up</button>
+    <button id="login">Log in</button>
+    <span id="status"></span>
+  </div>
+
+  <div class="card">
+    <h3>Chat</h3>
+    <textarea id="msg" rows="2" placeholder="Ask something..."></textarea>
+    <button id="send">Send</button>
+    <pre id="out"></pre>
+  </div>
+
+  <div class="card">
+    <h3>Vision</h3>
+    <input id="prompt" placeholder="Describe the image..." />
+    <input id="image" type="file" accept="image/*" />
+    <button id="analyze">Analyze</button>
+    <pre id="vout"></pre>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
