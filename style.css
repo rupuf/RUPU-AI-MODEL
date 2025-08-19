@@ -1,0 +1,6 @@
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:#0b0f17;color:#ebf1ff;margin:0}
+.wrap{width:min(900px,92%);margin:20px auto;display:grid;gap:16px}
+.card{background:#0f1526;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px}
+input,textarea,button{padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f1422;color:#ebf1ff}
+button{background:linear-gradient(180deg,#9ad0ff,#7ab8ff);color:#0b0f17;font-weight:700;cursor:pointer}
+pre{white-space:pre-wrap;background:#0e1322;padding:10px;border-radius:10px}
